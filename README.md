@@ -88,9 +88,3 @@ It combines **lexicon-based sentiment scoring (VADER)** with **ML models (TF-IDF
 - Adding bigrams captured short phrases (e.g., “not good”), improving performance slightly.
 
 ---
-
-## 🚀 How to Run
-
-1. Clone repo & install dependencies:
-   ```bash
-   pip install -r requirements.txt
